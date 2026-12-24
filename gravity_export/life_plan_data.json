@@ -1,0 +1,566 @@
+{
+  "meta": {
+    "app_name": "LifeBalance Planner",
+    "version": "1.2.0",
+    "updated_week": "2026-12-23 ถึง 2026-12-29",
+    "timezone": "Asia/Bangkok",
+    "area_focus": "บางจาก - พระโขนง - สุขุมวิท & แลนด์มาร์กกรุงเทพฯ"
+  },
+  "rules": {
+    "work_hours": "10:00 - 20:00",
+    "email_cutoff": "20:30",
+    "email_rounds": [
+      "10:00",
+      "14:30",
+      "18:30"
+    ],
+    "wind_down_time": "23:30",
+    "posture_break_minutes": 50,
+    "posture_break_duration": "3-5 นาที (ลุกเดิน/ยืดเส้น หรือสลับนั่งพักยกขา)",
+    "sleep_window": "00:30 - 01:00 ถึง 08:30",
+    "evening_workout_window": "20:00 - 22:30"
+  },
+  "daily_schedule": [
+    {
+      "id": "morning_prep",
+      "start": "08:30",
+      "end": "09:45",
+      "title": "ตื่นนอนและเตรียมตัว",
+      "detail": "ดื่มน้ำเปล่า อาบน้ำ กาแฟไม่หวานคู่กับอาหารเช้าเบา ๆ เน้นโปรตีนหรือใยอาหาร แล้วเดินทางไปทำงาน",
+      "tag": "routine",
+      "mode": "all"
+    },
+    {
+      "id": "email_1",
+      "start": "10:00",
+      "end": "10:30",
+      "title": "อีเมลและแชตงานรอบที่ 1",
+      "detail": "คัดกรองงานด่วน ตอบลูกค้า และจัดลำดับงานสำคัญ 3 อย่างของวัน",
+      "tag": "email",
+      "mode": "all"
+    },
+    {
+      "id": "deep_work_1",
+      "start": "10:30",
+      "end": "13:30",
+      "title": "โฟกัสงานหลัก (Deep Work)",
+      "detail": "ลุยงานที่ใช้สมาธิสูง ปิดแจ้งเตือนที่ไม่ด่วน และสลับอิริยาบถทุก 50 นาที (ลุกเดิน/ยืดเส้น 3-5 นาที)",
+      "tag": "work",
+      "mode": "all"
+    },
+    {
+      "id": "lunch",
+      "start": "13:30",
+      "end": "14:30",
+      "title": "พักกลางวันแบบไม่อยู่หน้าจอ",
+      "detail": "ทานมื้อหลักเน้นผัก โปรตีนไม่ติดมัน ลดของทอด/กะทิ แล้วเดินย่อย 10 นาที",
+      "tag": "meal",
+      "mode": "all"
+    },
+    {
+      "id": "email_2",
+      "start": "14:30",
+      "end": "15:00",
+      "title": "อีเมลและประสานงานรอบที่ 2",
+      "detail": "อัปเดตสถานะงาน ตอบข้อความค้าง และจัดการงานธุรการ",
+      "tag": "email",
+      "mode": "all"
+    },
+    {
+      "id": "ops_work",
+      "start": "15:00",
+      "end": "18:30",
+      "title": "งานหน้างานและประชุม",
+      "detail": "จัดการงานปฏิบัติการหรือเคสต่อเนื่อง พร้อมคงจังหวะสลับยืน-นั่งทุก 50 นาที",
+      "tag": "work",
+      "mode": "all"
+    },
+    {
+      "id": "email_3_dinner",
+      "start": "18:30",
+      "end": "19:00",
+      "title": "อีเมลรอบสุดท้าย + มื้อเย็นเบา ๆ",
+      "detail": "ตอบข้อความปิดรอบวัน และทานมื้อเย็นย่อยง่าย (กรณีเป็นคืนออกกำลังกาย)",
+      "tag": "email",
+      "mode": "workout"
+    },
+    {
+      "id": "email_3_social",
+      "start": "18:30",
+      "end": "19:00",
+      "title": "อีเมลรอบสุดท้ายและปิดจ๊อบเร็ว",
+      "detail": "สรุปงานค้างและปิดงานให้เสร็จภายใน 19:00 น. เพื่อเตรียมออกไปทานข้าวกับเพื่อนหรือคนรัก",
+      "tag": "email",
+      "mode": "social"
+    },
+    {
+      "id": "wrap_up",
+      "start": "19:00",
+      "end": "20:00",
+      "title": "เก็บงานและวางแผนพรุ่งนี้",
+      "detail": "เก็บรายละเอียดงานและจด 3 งานหลักของวันพรุ่งนี้ งดเปิดอีเมลงานหลัง 20:30 น.",
+      "tag": "work",
+      "mode": "workout"
+    },
+    {
+      "id": "workout_slot",
+      "start": "20:00",
+      "end": "22:15",
+      "title": "โหมดออกกำลังกาย (เดินเร็ว / ว่ายน้ำ / เวท)",
+      "detail": "เดินเร็วในสวนหรือว่ายน้ำ 30-45 นาที หรือเวทเทรนนิง 30-45 นาที คูลดาวน์และอาบน้ำให้เสร็จก่อน 22:30 น.",
+      "tag": "workout",
+      "mode": "workout"
+    },
+    {
+      "id": "social_slot",
+      "start": "19:30",
+      "end": "22:00",
+      "title": "โหมดเข้าสังคม / เดต / นัดทานข้าว",
+      "detail": "ออกไปทานข้าวกับเพื่อน คนรัก หรือครอบครัวแบบผ่อนคลาย (สัปดาห์ละ 1-2 คืนในวันธรรมดา)",
+      "tag": "social",
+      "mode": "social"
+    },
+    {
+      "id": "hobby_slot",
+      "start": "22:30",
+      "end": "23:30",
+      "title": "เวลาส่วนตัวและงานอดิเรก",
+      "detail": "ทำโปรเจกต์ที่ชอบ อ่านเรื่องที่สนใจ หรือพูดคุยพักผ่อนกับคนใกล้ชิด",
+      "tag": "hobby",
+      "mode": "all"
+    },
+    {
+      "id": "wind_down",
+      "start": "23:30",
+      "end": "00:45",
+      "title": "หรี่ไฟและเตรียมเข้านอน",
+      "detail": "วางมือถือ งดจอเกี่ยวกับงานหรือกราฟ เพื่อหลับสนิทช่วง 00:30 - 01:00 น. (เก็บชั่วโมงนอน 7.5-8 ชม.)",
+      "tag": "sleep",
+      "mode": "all"
+    }
+  ],
+  "weekly_rhythm": [
+    {
+      "day": "จันทร์",
+      "mode": "workout",
+      "plan": "โฟกัสงาน + เดินเร็วในสวนหรือว่ายน้ำ 30-45 นาที (20:00-21:00)"
+    },
+    {
+      "day": "อังคาร",
+      "mode": "social",
+      "plan": "โหมดยืดหยุ่น: นัดทานข้าวเพื่อน/เดต (19:30-22:00) หรือพักเดินเบา ๆ"
+    },
+    {
+      "day": "พุธ",
+      "mode": "workout",
+      "plan": "โฟกัสงาน + เวทเทรนนิง 30-45 นาที (21:15-22:00)"
+    },
+    {
+      "day": "พฤหัสบดี",
+      "mode": "social",
+      "plan": "โหมดยืดหยุ่น: นัดสังคม/ดินเนอร์ หรือลุยงานอดิเรกส่วนตัว"
+    },
+    {
+      "day": "ศุกร์",
+      "mode": "workout",
+      "plan": "โฟกัสงาน + เดินเร็ว/ว่ายน้ำคลายล้าปิดสัปดาห์ (20:00-21:00)"
+    },
+    {
+      "day": "เสาร์",
+      "mode": "hobby",
+      "plan": "ออกกำลังกาย 1 รอบ + ครึ่งวันสำหรับเวิร์กช็อป คาเฟ่ หรือเจอเพื่อน"
+    },
+    {
+      "day": "อาทิตย์",
+      "mode": "rest",
+      "plan": "Active Rest เต็มวัน งดเช็กงาน เดต/ครอบครัว/เดินเล่นสวนหรืออีเวนต์"
+    }
+  ],
+  "discover_places": [
+    {
+      "name": "Copper Beyond Buffet (Gaysorn Amarin)",
+      "category": "buffet",
+      "area": "เกษรอัมรินทร์ ชิดลม (ติด BTS ชิดลม)",
+      "hours": "ทุกวัน รอบ 12:00 - 21:30 น. (แนะนำจองล่วงหน้า)",
+      "highlight": "บุฟเฟต์นานาชาติไฟน์ไดนิงติดเทรนด์ ซุปทรัฟเฟิล วากิว หอยเชลล์ และซีฟู้ดพรีเมียม",
+      "map_query": "Copper Beyond Buffet Gaysorn Amarin Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "คิวฮิตติดเทรนด์"
+    },
+    {
+      "name": "Kouen Sushi & Yakiniku Buffet (101 True Digital Park)",
+      "category": "buffet",
+      "area": "101 True Digital Park บางจาก (BTS ปุณณวิถี)",
+      "hours": "ทุกวัน 11:00 - 22:00 น.",
+      "highlight": "บุฟเฟต์แซลมอน ซูชิ และปิ้งย่างวากิวพรีเมียมใกล้บ้าน แวะหลังเลิกงานหรือวันหยุดได้ทันที",
+      "map_query": "Kouen Sushi Bar 101 True Digital Park",
+      "venue": "true_digital_cloud11",
+      "trending": true,
+      "trend_tag": "ฮิตย่านปุณณวิถี"
+    },
+    {
+      "name": "Sukishi Charcoal Grill & Shabushi Buffet (Seacon Square)",
+      "category": "buffet",
+      "area": "ซีคอนสแควร์ ศรีนครินทร์ (MRT สวนหลวง ร.9)",
+      "hours": "ทุกวัน 10:30 - 21:30 น.",
+      "highlight": "บุฟเฟต์ปิ้งย่างเกาหลีและชาบูสายพานยอดฮิต เหมาะนัดเพื่อนสังสรรค์พร้อมเดินงานแฟร์ซีคอน",
+      "map_query": "Seacon Square Srinagarindra Bangkok",
+      "venue": "seacon",
+      "trending": true,
+      "trend_tag": "บุฟเฟต์ยอดนิยม"
+    },
+    {
+      "name": "Goji Kitchen + Bar (Bangkok Marriott Marquis Queen's Park)",
+      "category": "hotel_buffet",
+      "area": "สุขุมวิท 22 (ใกล้ BTS พร้อมพงษ์)",
+      "hours": "บุฟเฟต์มื้อค่ำ 17:30 - 22:00 น. | เสาร์-อาทิตย์ Brunch 12:00 - 14:30 น.",
+      "highlight": "บุฟเฟต์อาหารโรงแรม 5 ดาวติดเทรนด์ หอยนางรมสดหลายสายพันธุ์ ปู ซีฟู้ด และสเต๊กเนื้อพรีเมียม",
+      "map_query": "Goji Kitchen + Bar Bangkok Marriott Marquis Queen's Park",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "บุฟเฟต์โรงแรมตัวท็อป"
+    },
+    {
+      "name": "Ventisi International Buffet (Centara Grand at CentralWorld)",
+      "category": "hotel_buffet",
+      "area": "ชั้น 24 โรงแรมเซ็นทาราแกรนด์ เซ็นทรัลเวิลด์",
+      "hours": "ทุกวัน 12:00 - 15:00 น. และ 18:00 - 22:30 น.",
+      "highlight": "บุฟเฟต์โรงแรมนานาชาติ อิตาเลียน-ไทย-ซีฟู้ด ใจกลาง CTW ทานเสร็จเดินชมไฟคริสต์มาสต่อได้เลย",
+      "map_query": "Ventisi Centara Grand at CentralWorld",
+      "venue": "ctw",
+      "trending": true,
+      "trend_tag": "ฮิตช่วงเทศกาล"
+    },
+    {
+      "name": "Rain Tree Café (The Athenee Hotel Bangkok)",
+      "category": "hotel_buffet",
+      "area": "ถนนวิทยุ เพลินจิต (ใกล้สวนลุมพินี & BTS เพลินจิต)",
+      "hours": "มื้อกลางวัน 12:00 - 14:30 น. | มื้อค่ำ 18:00 - 22:00 น.",
+      "highlight": "บุฟเฟต์โรงแรมหรูบรรยากาศคลาสสิก ซีฟู้ดออนไอซ์ ล็อบสเตอร์ และไลน์ของหวานระดับพรีเมียม",
+      "map_query": "Rain Tree Cafe The Athenee Hotel Bangkok",
+      "venue": "lumpini",
+      "trending": true,
+      "trend_tag": "พรีเมียมใกล้สวนลุม"
+    },
+    {
+      "name": "Tichuca Rooftop Bar",
+      "category": "rooftop",
+      "area": "ชั้น 46 ตึก T-One สุขุมวิท 40 (ติด BTS ทองหล่อ)",
+      "hours": "ทุกวัน 17:00 - 00:00 น.",
+      "highlight": "รูฟท็อปบาร์ต้นไม้ไฟ LED แลนด์มาร์กติดเทรนด์สุขุมวิท ลมเย็น วิวเมืองสวย เหมาะนัดสังสรรค์หลังเลิกงาน",
+      "map_query": "Tichuca Rooftop Bar Sukhumvit 40 Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "รูฟท็อปไวรัล"
+    },
+    {
+      "name": "Octave Rooftop Lounge & Bar (Marriott Sukhumvit 57)",
+      "category": "rooftop",
+      "area": "ชั้น 45-49 สุขุมวิท 57 (BTS ทองหล่อ)",
+      "hours": "ทุกวัน 17:00 - 02:00 น.",
+      "highlight": "รูฟท็อปชมพระอาทิตย์ตกและไฟตึกระฟ้า 360 องศาแบบไร้กระจกกั้น เหมาะสำหรับคืนโหมดเดต",
+      "map_query": "Octave Rooftop Lounge & Bar Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "วิว 360° ทองหล่อ"
+    },
+    {
+      "name": "Red Sky Rooftop (Centara Grand at CentralWorld)",
+      "category": "rooftop",
+      "area": "ชั้น 55 เซ็นทรัลเวิลด์ ราชประสงค์",
+      "hours": "ทุกวัน 17:00 - 01:00 น.",
+      "highlight": "รูฟท็อปบาร์และห้องอาหารลอยฟ้าแลนด์มาร์ก CTW มองเห็นแสงไฟเทศกาลทั่วแยกราชประสงค์",
+      "map_query": "Red Sky Rooftop CentralWorld Bangkok",
+      "venue": "ctw",
+      "trending": true,
+      "trend_tag": "วิวไฟราชประสงค์"
+    },
+    {
+      "name": "EA Rooftop at The Empire (Nobu Bangkok)",
+      "category": "rooftop",
+      "area": "ชั้น 55-58 เอ็มไพร์ทาวเวอร์ สาทร (BTS ช่องนนทรี)",
+      "hours": "ทุกวัน 17:30 - 00:30 น.",
+      "highlight": "รูฟท็อปเดสติเนชันเปิดใหม่ระดับโลก วิวโค้งแม่น้ำเจ้าพระยาและมหานครยามค่ำคืน",
+      "map_query": "EA Rooftop at The Empire Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "แลนด์มาร์กใหม่"
+    },
+    {
+      "name": "theCOMMONS Cloud 11 & Specialty Cafes",
+      "category": "cafe",
+      "area": "โครงการ Cloud 11 สุขุมวิท (ปุณณวิถี - อุดมสุข)",
+      "hours": "ทุกวัน 08:00 - 23:00 น.",
+      "highlight": "คอมมูนิตี้คาเฟ่สาขาใหญ่ที่สุดในฮับครีเอเตอร์เปิดใหม่ พร้อมขึ้นเดินเล่นสวนลอยฟ้า Cloud 11 Park",
+      "map_query": "Cloud 11 Sukhumvit Bangkok",
+      "venue": "true_digital_cloud11",
+      "trending": true,
+      "trend_tag": "เปิดใหม่สุขุมวิทใต้"
+    },
+    {
+      "name": "Huan Coffee & Roastery Sukhumvit 101/1",
+      "category": "cafe",
+      "area": "สุขุมวิท 101/1 บางจาก",
+      "hours": "ทุกวัน 08:00 - 16:30 น.",
+      "highlight": "ร้านกาแฟและโรงคั่วบรรยากาศอบอุ่น เหมาะแวะก่อนเข้างานหรือเช้าวันเสาร์-อาทิตย์",
+      "map_query": "Huan Coffee & Roastery Sukhumvit 101/1 Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "Specialty ใกล้บ้าน"
+    },
+    {
+      "name": "backofhouse coffee - Sukhumvit 60",
+      "category": "cafe",
+      "area": "สุขุมวิท 60 พระโขนงใต้",
+      "hours": "จ.-ศ. 07:30-16:00 | ส.-อา. 08:30-17:00 น.",
+      "highlight": "เปลี่ยนบรรยากาศนั่งจิบกาแฟคัดเมล็ดพิเศษช่วงสายหรือบ่ายวันหยุด",
+      "map_query": "backofhouse coffee Sukhumvit 60 Bangkok",
+      "venue": "other_venue",
+      "trending": false,
+      "trend_tag": ""
+    },
+    {
+      "name": "Notbaddays Coffee",
+      "category": "cafe",
+      "area": "Sukhumvit Suite บางจาก",
+      "hours": "อ.-ศ. 08:00-17:00 | ส.-อา. 09:00-18:00 น. (ปิด จ.)",
+      "highlight": "คาเฟ่โทนมินิมอลเปิดถึงเย็นในวันหยุด เหมาะนัดเพื่อนหรือคนรักนั่งชิล",
+      "map_query": "Notbaddays Coffee Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "ฮิตย่านบางจาก"
+    },
+    {
+      "name": "The Glass Room",
+      "category": "dinner",
+      "area": "สุขุมวิท 101/1 บางจาก",
+      "hours": "ทุกวัน 13:00 - 02:00 น.",
+      "highlight": "คาเฟ่และร้านอาหารบรรยากาศห้องกระจกเปิดดึก เข้ากับตารางเลิกงานช่วงค่ำ",
+      "map_query": "The Glass Room Sukhumvit 101/1 Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "เปิดดึกใกล้บ้าน"
+    },
+    {
+      "name": "KLER",
+      "category": "dinner",
+      "area": "สุขุมวิท 101/1 บางนาเหนือ",
+      "hours": "จ., พ.-อา. 17:00 - 23:00 น. (ปิด อ.)",
+      "highlight": "ร้านมื้อค่ำบรรยากาศเป็นส่วนตัว เหมาะสำหรับนัดเดตหลังเลิกงาน",
+      "map_query": "KLER Sukhumvit 101/1 Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "เหมาะนัดเดต"
+    },
+    {
+      "name": "Siam Paragon Gourmet & Luxury Dining",
+      "category": "dinner",
+      "area": "ชั้น G และชั้น 4 สยามพารากอน (ติด BTS สยาม)",
+      "hours": "ทุกวัน 10:00 - 22:00 น.",
+      "highlight": "รวมร้านดินเนอร์และร้านดังคิวฮิตใจกลางสยาม นัดทานข้าวก่อนเดินชมงานไฟเทศกาลหน้าลานพารากอน",
+      "map_query": "Siam Paragon Bangkok",
+      "venue": "paragon",
+      "trending": true,
+      "trend_tag": "รวมร้านคิวฮิต"
+    },
+    {
+      "name": "เผ็ดเด้อ",
+      "category": "dinner",
+      "area": "วชิรธรรมสาธิต 10 บางนาเหนือ",
+      "hours": "ทุกวัน 15:00 - 00:00 น.",
+      "highlight": "นัดเพื่อนทานมื้อแซ่บ ๆ หลังเลิกงาน เปิดถึงเที่ยงคืน",
+      "map_query": "เผ็ดเด้อ วชิรธรรมสาธิต 10 กรุงเทพ",
+      "venue": "other_venue",
+      "trending": false,
+      "trend_tag": ""
+    },
+    {
+      "name": "Saffron Cruise by Banyan Tree (ล่องเรือดินเนอร์เจ้าพระยา)",
+      "category": "cruise",
+      "area": "ท่าเรือไอคอนสยาม (ICONSIAM Pier)",
+      "hours": "เช็กอิน 18:30 น. | ล่องเรือ 19:00 - 22:00 น.",
+      "highlight": "ล่องเรือดินเนอร์อาหารไทยร่วมสมัยระดับไฟน์ไดนิงพร้อมดาดฟ้า Moon Deck ชมวิววัดอรุณฯ ยามค่ำคืน",
+      "map_query": "ICONSIAM Pier Saffron Cruise Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "ล่องเรือหรูติดเทรนด์"
+    },
+    {
+      "name": "Super Galaxy Cruise & Chao Phraya Princess",
+      "category": "cruise",
+      "area": "ท่าเรือเอเชียทีค / ท่าเรือไอคอนสยาม",
+      "hours": "รอบดินเนอร์ทุกวัน 19:30 - 21:30 น. (มีรอบ Sunset เสาร์-อาทิตย์)",
+      "highlight": "เรือสำราญ 3 ชั้นลำใหม่ติดเทรนด์ บุฟเฟต์ซีฟู้ด-นานาชาติ ดนตรีสด และดาดฟ้าเปิดโล่ง 360 องศา",
+      "map_query": "Asiatique Pier Dinner Cruise Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "เรือลำใหม่ยอดฮิต"
+    },
+    {
+      "name": "Wonderful Pearl Cruise (River City สี่พระยา)",
+      "category": "cruise",
+      "area": "ท่าเรือริเวอร์ซิตี้ แบงค็อก (เจริญกรุง 24)",
+      "hours": "ทุกวัน 19:30 - 21:30 น.",
+      "highlight": "ล่องเรือสำราญขนาดใหญ่พร้อมดาดฟ้าน้ำพุ ชมแสงสีสองฝั่งแม่น้ำเจ้าพระยา เหมาะทั้งคู่รักและครอบครัว",
+      "map_query": "River City Bangkok Pier",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "วิววัดอรุณฯ ยามค่ำ"
+    },
+    {
+      "name": "ทรู ดิจิทัล พาร์ค (JINGLE BELL ROCK) & Cloud 11 Sky Park",
+      "category": "event",
+      "area": "สุขุมวิท 101 - อุดมสุข (ติด BTS ปุณณวิถี / อุดมสุข)",
+      "hours": "ทุกวัน 10:00 - 22:00 น. (ตลอดช่วงส่งท้ายปี)",
+      "highlight": "งานไฟคริสต์มาสและศิลปะ BOMFHA ที่ True Digital Park เชื่อมเดินรับลมสวนลอยฟ้า Cloud 11 Park",
+      "map_query": "True Digital Park Bangkok",
+      "venue": "true_digital_cloud11",
+      "trending": true,
+      "trend_tag": "จัดอยู่ตอนนี้"
+    },
+    {
+      "name": "BITEC บางนา (GON'S CHRISTMAS GARDEN & BEAT Active)",
+      "category": "event",
+      "area": "ไบเทค บุรี / SAMA Garden บางนา (ติด BTS บางนา)",
+      "hours": "ทุกวัน 10:00 - 21:00 น. (งานสวนเทศกาล 21-27 ธ.ค. 2569)",
+      "highlight": "สวนไฟเทศกาลส่งท้ายปีที่ SAMA Garden ไบเทค พร้อมโซนกีฬาอินดอร์ BEAT Active แก้เบื่อวันหยุด",
+      "map_query": "BITEC Bangna Bangkok",
+      "venue": "bitec",
+      "trending": true,
+      "trend_tag": "จัดอยู่ 21-27 ธ.ค."
+    },
+    {
+      "name": "ศูนย์ฯ สิริกิติ์ QSNCC (Thailand Coffee Fest 'Year End' & Rice Fest)",
+      "category": "event",
+      "area": "ศูนย์การประชุมแห่งชาติสิริกิติ์ (MRT ศูนย์ฯ สิริกิติ์)",
+      "hours": "24 - 27 ธ.ค. 2569 เวลา 10:00 - 20:00 น.",
+      "highlight": "เทศกาลกาแฟพิเศษส่งท้ายปีและงานข้าวไทย รวมโรงคั่วทั่วประเทศ เดินเสร็จแวะสวนเบญจกิติต่อได้ทันที",
+      "map_query": "Queen Sirikit National Convention Center Bangkok",
+      "venue": "qsncc",
+      "trending": true,
+      "trend_tag": "ฮิตสุดสัปดาห์นี้"
+    },
+    {
+      "name": "เซ็นทรัลเวิลด์ CTW (Disney Pixar Christmas & Countdown Fest)",
+      "category": "event",
+      "area": "ลานหน้า centralwOrld ราชประสงค์ (BTS ชิดลม/สยาม)",
+      "hours": "ทุกวัน 10:00 - 22:00 น. (คืนเคาท์ดาวน์เปิดข้ามปี)",
+      "highlight": "ต้นคริสต์มาส LED สูง 40 เมตร โซนหิมะจำลอง ตลาดของขวัญ และเวทีคอนเสิร์ตส่งท้ายปี",
+      "map_query": "centralwOrld Bangkok",
+      "venue": "ctw",
+      "trending": true,
+      "trend_tag": "แลนด์มาร์กติดเทรนด์"
+    },
+    {
+      "name": "สยามพารากอน (Magical Festive Celebration & Parc Paragon)",
+      "category": "event",
+      "area": "ลานพาร์ค พารากอน & Paragon Hall (ติด BTS สยาม)",
+      "hours": "ทุกวัน 10:00 - 22:00 น.",
+      "highlight": "อุโมงค์ไฟคริสต์มาส อาร์ตอินสตอลเลชัน และมินิคอนเสิร์ตส่งท้ายปีใจกลางสยาม",
+      "map_query": "Siam Paragon Bangkok",
+      "venue": "paragon",
+      "trending": true,
+      "trend_tag": "จัดอยู่ตอนนี้"
+    },
+    {
+      "name": "ซีคอนสแควร์ ศรีนครินทร์ (ลานน้ำพุ Theme Fair & MUNx2)",
+      "category": "event",
+      "area": "ซีคอนสแควร์ ถนนศรีนครินทร์ (MRT สวนหลวง ร.9)",
+      "hours": "ทุกวัน 10:30 - 21:30 น.",
+      "highlight": "อีเวนต์จำลองบรรยากาศธีมพิเศษกลางลานน้ำพุที่เปลี่ยนทุกสัปดาห์ พร้อมร้านอาหารไวรัลและโซนอาร์ต MUNx2",
+      "map_query": "Seacon Square Srinagarindra Bangkok",
+      "venue": "seacon",
+      "trending": true,
+      "trend_tag": "ธีมงานไวรัล"
+    },
+    {
+      "name": "สวนลุมพินี (คอนเสิร์ตดนตรีในสวน & เดิน-วิ่งรับลมหนาว)",
+      "category": "event",
+      "area": "อาคารลุมพินีสถาน สวนลุมพินี (MRT สีลม / ลุมพินี)",
+      "hours": "สวนเปิด 04:30 - 22:00 น. | ดนตรีในสวนอาทิตย์ 27 ธ.ค. 17:30 น.",
+      "highlight": "ฟังดนตรีออร์เคสตราในสวนรับลมเย็นส่งท้ายปี (เข้าชมฟรี) ปั่นเรือเป็ด หรือวิ่ง Active Rest",
+      "map_query": "Lumpini Park Bangkok",
+      "venue": "lumpini",
+      "trending": true,
+      "trend_tag": "เข้าชมฟรีวันอาทิตย์"
+    },
+    {
+      "name": "อิมแพ็ค เมืองทองธานี (OTOP City 2026 & Lakeside Fest)",
+      "category": "event",
+      "area": "อาคารชาเลนเจอร์ 1-3 & ทะเลสาบเมืองทองธานี (รถไฟฟ้าสายสีชมพู)",
+      "hours": "19 - 27 ธ.ค. 2569 เวลา 10:00 - 21:00 น.",
+      "highlight": "มหกรรมของกินของฝากทั่วไทยส่งท้ายปีที่ชาเลนเจอร์ พร้อมโซนโกคาร์ทและร้านชิลริมทะเลสาบเมืองทอง",
+      "map_query": "IMPACT Challenger Muang Thong Thani",
+      "venue": "impact",
+      "trending": true,
+      "trend_tag": "จัดอยู่ 19-27 ธ.ค."
+    },
+    {
+      "name": "วันแบงค็อก (The Starlit Christmas Tree & Show)",
+      "category": "event",
+      "area": "พระราม 4 - วิทยุ (ติด MRT ลุมพินี ตรงข้ามสวนลุม)",
+      "hours": "ทุกวัน 10:00 - 22:00 น. | โชว์ไฟ 18:30 / 19:30 / 20:30 น.",
+      "highlight": "ขบวน Christmas Troupe และสวนไฟฤดูหนาวกลางแลนด์มาร์กแห่งใหม่ถนนพระราม 4",
+      "map_query": "One Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "โชว์ไฟทุกค่ำ"
+    },
+    {
+      "name": "Aromdee Art Studio",
+      "category": "workshop",
+      "area": "สุขุมวิท 64 พระโขนงใต้ (ใกล้ BTS ปุณณวิถี)",
+      "hours": "อ.-อา. 10:00 - 19:00 น. (ปิด จ.)",
+      "highlight": "เวิร์กช็อปปั้นเซรามิกและเพนต์แก้ว พักสายตาจากหน้าจอในวันหยุด",
+      "map_query": "Aromdee Art Studio Sukhumvit 64 Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "ฮิตสายคราฟต์"
+    },
+    {
+      "name": "Cave Craft Art Studio & Cafe",
+      "category": "workshop",
+      "area": "อุดมสุข 46 บางนาเหนือ",
+      "hours": "ทุกวัน 10:00 - 19:00 น.",
+      "highlight": "เวิร์กช็อปศิลปะ เทสีหมี และงานแฮนด์เมดพร้อมคาเฟ่ครบในที่เดียว",
+      "map_query": "Cave Craft Art Studio & Cafe Udomsuk Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "เดตสายอาร์ต"
+    },
+    {
+      "name": "MUNx2 Creative Workshop Zone (Seacon Square)",
+      "category": "workshop",
+      "area": "โซน MUNx2 ซีคอนสแควร์ ศรีนครินทร์",
+      "hours": "ทุกวัน 11:00 - 20:30 น.",
+      "highlight": "โซนรวมสตูดิโอเวิร์กช็อป DIY งานศิลปะ ทำพวงกุญแจ และนิทรรศการหมุนเวียนสำหรับวันหยุด",
+      "map_query": "MUNx2 Seacon Square Bangkok",
+      "venue": "seacon",
+      "trending": true,
+      "trend_tag": "ครีเอทีฟโซนฮิต"
+    },
+    {
+      "name": "มูลนิธิอาสาสมัครเพื่อสังคม",
+      "category": "volunteer",
+      "area": "ประชาราษฎร์บำเพ็ญ 5 ห้วยขวาง (MRT ห้วยขวาง)",
+      "hours": "รอบอาสา 26-27 ธ.ค. 2569 (08:30-17:00) | สนง. จ.-ศ. 09:00-17:00",
+      "highlight": "คัดแยกสิ่งของ ผลิตสื่อการเรียนรู้เด็ก และจัดชุดเวชภัณฑ์ (เช็กที่ว่างทาง JitArsaBank)",
+      "map_query": "มูลนิธิอาสาสมัครเพื่อสังคม ห้วยขวาง กรุงเทพ",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "เปิดรับสุดสัปดาห์นี้"
+    },
+    {
+      "name": "สวนสาธารณะเฉลิมพระเกียรติ 6 รอบ พระชนมพรรษา (อาสาดูแลต้นไม้)",
+      "category": "volunteer",
+      "area": "พระราม 3 บางคอแหลม",
+      "hours": "กิจกรรม 27 ธ.ค. 2569 (08:30-12:30) | สวนเปิด 05:00-21:00",
+      "highlight": "กิจกรรมปลูกและดูแลต้นไม้ฟอกปอดให้เมือง (เช็กเกณฑ์รับสมัครบน JitArsaBank)",
+      "map_query": "สวนสาธารณะเฉลิมพระเกียรติ 6 รอบ พระชนมพรรษา พระราม 3",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "อาสาสิ่งแวดล้อม"
+    }
+  ]
+}

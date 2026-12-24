@@ -1,0 +1,147 @@
+{
+  "seasonal_events": [
+    {
+      "name": "ทรู ดิจิทัล พาร์ค (Tech & Art Exhibition) & Cloud 11 Sky Park",
+      "category": "event",
+      "area": "สุขุมวิท 101 - อุดมสุข (ติด BTS ปุณณวิถี / อุดมสุข)",
+      "hours": "ทุกวัน 10:00 - 22:00 น.",
+      "highlight": "นิทรรศการศิลปะและอีเวนต์ไลฟ์สไตล์ที่ True Digital Park เชื่อมเดินเล่นสวนลอยฟ้า Cloud 11 Park",
+      "map_query": "True Digital Park Bangkok",
+      "venue": "true_digital_cloud11",
+      "trending": true,
+      "trend_tag": "ฮิตสุขุมวิทใต้",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "name": "BITEC บางนา (Exhibition Fair & BEAT Active Indoor Sports)",
+      "category": "event",
+      "area": "ไบเทค บางนา (ติด BTS บางนา)",
+      "hours": "ทุกวัน 10:00 - 21:00 น.",
+      "highlight": "งานแฟร์แสดงสินค้า คอนเสิร์ต BITEC Live และโซนแอ็กทิวิตีในร่ม BEAT Active สำหรับวันหยุด",
+      "map_query": "BITEC Bangna Bangkok",
+      "venue": "bitec",
+      "trending": true,
+      "trend_tag": "อีเวนต์บางนา",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "name": "ศูนย์ฯ สิริกิติ์ QSNCC (Lifestyle & Expo Hall เชื่อมสวนเบญจกิติ)",
+      "category": "event",
+      "area": "ศูนย์การประชุมแห่งชาติสิริกิติ์ (MRT ศูนย์ฯ สิริกิติ์)",
+      "hours": "ทุกวัน 10:00 - 20:00 น.",
+      "highlight": "มหกรรมงานแฟร์ประจำสัปดาห์ (กาแฟ หนังสือ ท่องเที่ยว ไลฟ์สไตล์) เดินเชื่อม Skywalk สวนเบญจกิติได้ทันที",
+      "map_query": "Queen Sirikit National Convention Center Bangkok",
+      "venue": "qsncc",
+      "trending": true,
+      "trend_tag": "ฮิตสุดสัปดาห์",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "name": "เซ็นทรัลเวิลด์ CTW (Outdoor Square Festival & Market)",
+      "category": "event",
+      "area": "ลานหน้า centralwOrld ราชประสงค์ (BTS ชิดลม/สยาม)",
+      "hours": "ทุกวัน 10:00 - 22:00 น.",
+      "highlight": "เทศกาลอาหาร ตลาดป๊อปอัป และงานแสดงแสงสีกลางลานหน้า CTW ใจกลางราชประสงค์",
+      "map_query": "centralwOrld Bangkok",
+      "venue": "ctw",
+      "trending": true,
+      "trend_tag": "แลนด์มาร์กติดเทรนด์",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "name": "สยามพารากอน (Parc Paragon Pop-Up & Paragon Hall)",
+      "category": "event",
+      "area": "สยามพารากอน (ติด BTS สยาม)",
+      "hours": "ทุกวัน 10:00 - 22:00 น.",
+      "highlight": "อีเวนต์ป๊อปอัปแบรนด์ดัง นิทรรศการศิลปะ และมินิคอนเสิร์ตใจกลางสยาม",
+      "map_query": "Siam Paragon Bangkok",
+      "venue": "paragon",
+      "trending": true,
+      "trend_tag": "ใจกลางสยาม",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "name": "ซีคอนสแควร์ ศรีนครินทร์ (ลานน้ำพุ Theme Fair & MUNx2)",
+      "category": "event",
+      "area": "ซีคอนสแควร์ ถนนศรีนครินทร์ (MRT สวนหลวง ร.9)",
+      "hours": "ทุกวัน 10:30 - 21:30 น.",
+      "highlight": "งานแฟร์จำลองสถานที่ธีมไวรัลกลางลานน้ำพุที่สลับธีมใหม่ทุกสัปดาห์ พร้อมโซนอาร์ต MUNx2",
+      "map_query": "Seacon Square Srinagarindra Bangkok",
+      "venue": "seacon",
+      "trending": true,
+      "trend_tag": "ธีมงานไวรัล",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "name": "สวนลุมพินี (ดนตรีในสวน & Active Rest เดิน-วิ่ง-เรือเป็ด)",
+      "category": "event",
+      "area": "สวนลุมพินี ถนนพระราม 4 (MRT สีลม / ลุมพินี)",
+      "hours": "ทุกวัน 04:30 - 22:00 น. (งานกาชาด 18-31 ม.ค. 2570)",
+      "highlight": "พักผ่อนรับลมเย็น เดิน-วิ่ง ปั่นเรือเป็ด และชมดนตรีในสวนหรือเทศกาลประจำฤดูกาล",
+      "map_query": "Lumpini Park Bangkok",
+      "venue": "lumpini",
+      "trending": true,
+      "trend_tag": "โอเอซิสกลางเมือง",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "name": "อิมแพ็ค เมืองทองธานี (Concert, Expo & Lakeside Muang Thong)",
+      "category": "event",
+      "area": "อิมแพ็ค อารีน่า & ชาเลนเจอร์ เมืองทองธานี (รถไฟฟ้าสายสีชมพู)",
+      "hours": "ทุกวัน 10:00 - 21:00 น.",
+      "highlight": "คอนเสิร์ตใหญ่ มหกรรมเอ็กซ์โปประจำสัปดาห์ และโซนโกคาร์ท-ร้านอาหารริมทะเลสาบเมืองทองธานี",
+      "map_query": "IMPACT Muang Thong Thani",
+      "venue": "impact",
+      "trending": true,
+      "trend_tag": "เมกะอีเวนต์",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "name": "วันแบงค็อก (One Bangkok Park & Art Loop)",
+      "category": "event",
+      "area": "พระราม 4 - วิทยุ (ติด MRT ลุมพินี)",
+      "hours": "ทุกวัน 10:00 - 22:00 น.",
+      "highlight": "ลานกิจกรรมกลางแจ้ง นิทรรศการศิลปะสาธารณะ และร้านอาหารใหม่ติดเทรนด์",
+      "map_query": "One Bangkok",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "แลนด์มาร์กพระราม 4",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    }
+  ],
+  "volunteer_pool": [
+    {
+      "name": "มูลนิธิอาสาสมัครเพื่อสังคม (กิจกรรมอาสาสุดสัปดาห์)",
+      "category": "volunteer",
+      "area": "ประชาราษฎร์บำเพ็ญ 5 ห้วยขวาง",
+      "hours": "เสาร์ - อาทิตย์ 08:30 - 17:00 น. | สนง. จ.-ศ. 09:00 - 17:00 น.",
+      "highlight": "คัดแยกสิ่งของ ผลิตสื่อการเรียนรู้เด็ก และจัดชุดเวชภัณฑ์ (เช็กรอบเปิดรับบน JitArsaBank)",
+      "map_query": "มูลนิธิอาสาสมัครเพื่อสังคม ห้วยขวาง กรุงเทพ",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "อาสาสุดสัปดาห์"
+    },
+    {
+      "name": "สวนสาธารณะเฉลิมพระเกียรติ 6 รอบ พระชนมพรรษา (อาสาดูแลต้นไม้)",
+      "category": "volunteer",
+      "area": "พระราม 3 บางคอแหลม",
+      "hours": "รอบกิจกรรมวันเสาร์-อาทิตย์ 08:30 - 12:30 น. | สวนเปิด 05:00 - 21:00 น.",
+      "highlight": "กิจกรรมปลูกและพรวนดินดูแลต้นไม้เพิ่มพื้นที่สีเขียวให้เมือง",
+      "map_query": "สวนสาธารณะเฉลิมพระเกียรติ 6 รอบ พระชนมพรรษา พระราม 3",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "อาสาสิ่งแวดล้อม"
+    },
+    {
+      "name": "มูลนิธิกระจกเงา (อาสาคัดแยกหนังสือและสิ่งของแบ่งปัน)",
+      "category": "volunteer",
+      "area": "วิภาวดีรังสิต 62 แยก 4-7 หลักสี่",
+      "hours": "ทุกวัน 09:00 - 17:00 น.",
+      "highlight": "ช่วยคัดแยกเสื้อผ้า หนังสือ และของใช้ส่งต่อชุมชนที่ขาดแคลน ลงทะเบียนล่วงหน้าได้ทุกสัปดาห์",
+      "map_query": "มูลนิธิกระจกเงา วิภาวดี 62 กรุงเทพ",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "เปิดรับทุกสัปดาห์"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<resources>
+    <color name="widget_chronometer_text">#2DD4BF</color>
+    <color name="widget_loading_bg">#1E293B</color>
+    <color name="widget_loading_text">#F1F5F9</color>
+</resources>

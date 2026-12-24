@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LifeBalance</string>
+    <string name="widget_description">แสดงบล็อกงานปัจจุบันและตัวนับถอยหลังสลับอิริยาบถ 50 นาที</string>
+</resources>
