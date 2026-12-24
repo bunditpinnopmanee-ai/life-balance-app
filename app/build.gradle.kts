@@ -1,21 +1,19 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
-val localPropsFile = rootProject.file("local.properties")
-val localRemoteUrl = if (localPropsFile.exists()) {
-    localPropsFile.readLines()
-        .map { it.trim() }
-        .firstOrNull { it.startsWith("DEFAULT_REMOTE_JSON_URL=") }
-        ?.substringAfter("DEFAULT_REMOTE_JSON_URL=")
-        ?.trim()
-} else {
-    null
+val localProps = Properties().apply {
+    val file = rootProject.file("local.properties")
+    if (file.exists()) {
+        file.inputStream().use { load(it) }
+    }
 }
 
-val defaultRemoteJsonUrl = (localRemoteUrl
+val defaultRemoteJsonUrl = (localProps.getProperty("DEFAULT_REMOTE_JSON_URL")
     ?: System.getenv("DEFAULT_REMOTE_JSON_URL")
     ?: "")
     .trim()
