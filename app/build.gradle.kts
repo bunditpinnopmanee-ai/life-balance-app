@@ -4,14 +4,18 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
-val localProps = java.util.Properties().apply {
-    val file = rootProject.file("local.properties")
-    if (file.exists()) {
-        file.inputStream().use { load(it) }
-    }
+val localPropsFile = rootProject.file("local.properties")
+val localRemoteUrl = if (localPropsFile.exists()) {
+    localPropsFile.readLines()
+        .map { it.trim() }
+        .firstOrNull { it.startsWith("DEFAULT_REMOTE_JSON_URL=") }
+        ?.substringAfter("DEFAULT_REMOTE_JSON_URL=")
+        ?.trim()
+} else {
+    null
 }
 
-val defaultRemoteJsonUrl = (localProps.getProperty("DEFAULT_REMOTE_JSON_URL")
+val defaultRemoteJsonUrl = (localRemoteUrl
     ?: System.getenv("DEFAULT_REMOTE_JSON_URL")
     ?: "")
     .trim()
@@ -26,8 +30,8 @@ android {
         applicationId = "com.lifebalance.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.1.0"
+        versionCode = 3
+        versionName = "1.2.0"
         buildConfigField("String", "DEFAULT_REMOTE_JSON_URL", "\"$defaultRemoteJsonUrl\"")
     }
 
