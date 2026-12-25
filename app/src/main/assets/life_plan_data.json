@@ -2,7 +2,7 @@
   "meta": {
     "app_name": "LifeBalance Planner",
     "version": "1.2.0",
-    "updated_week": "2026-12-23 ถึง 2026-12-29",
+    "updated_week": "2026-12-25 ถึง 2026-12-31",
     "timezone": "Asia/Bangkok",
     "area_focus": "บางจาก - พระโขนง - สุขุมวิท & แลนด์มาร์กกรุงเทพฯ"
   },
@@ -409,103 +409,103 @@
       "trend_tag": "วิววัดอรุณฯ ยามค่ำ"
     },
     {
-      "name": "ทรู ดิจิทัล พาร์ค (JINGLE BELL ROCK) & Cloud 11 Sky Park",
+      "name": "ทรู ดิจิทัล พาร์ค (Tech & Art Exhibition) & Cloud 11 Sky Park",
       "category": "event",
       "area": "สุขุมวิท 101 - อุดมสุข (ติด BTS ปุณณวิถี / อุดมสุข)",
-      "hours": "ทุกวัน 10:00 - 22:00 น. (ตลอดช่วงส่งท้ายปี)",
-      "highlight": "งานไฟคริสต์มาสและศิลปะ BOMFHA ที่ True Digital Park เชื่อมเดินรับลมสวนลอยฟ้า Cloud 11 Park",
+      "hours": "ทุกวัน 10:00 - 22:00 น.",
+      "highlight": "นิทรรศการศิลปะและอีเวนต์ไลฟ์สไตล์ที่ True Digital Park เชื่อมเดินเล่นสวนลอยฟ้า Cloud 11 Park",
       "map_query": "True Digital Park Bangkok",
       "venue": "true_digital_cloud11",
       "trending": true,
-      "trend_tag": "จัดอยู่ตอนนี้"
+      "trend_tag": "ฮิตสุขุมวิทใต้"
     },
     {
-      "name": "BITEC บางนา (GON'S CHRISTMAS GARDEN & BEAT Active)",
+      "name": "BITEC บางนา (Exhibition Fair & BEAT Active Indoor Sports)",
       "category": "event",
-      "area": "ไบเทค บุรี / SAMA Garden บางนา (ติด BTS บางนา)",
-      "hours": "ทุกวัน 10:00 - 21:00 น. (งานสวนเทศกาล 21-27 ธ.ค. 2569)",
-      "highlight": "สวนไฟเทศกาลส่งท้ายปีที่ SAMA Garden ไบเทค พร้อมโซนกีฬาอินดอร์ BEAT Active แก้เบื่อวันหยุด",
+      "area": "ไบเทค บางนา (ติด BTS บางนา)",
+      "hours": "ทุกวัน 10:00 - 21:00 น.",
+      "highlight": "งานแฟร์แสดงสินค้า คอนเสิร์ต BITEC Live และโซนแอ็กทิวิตีในร่ม BEAT Active สำหรับวันหยุด",
       "map_query": "BITEC Bangna Bangkok",
       "venue": "bitec",
       "trending": true,
-      "trend_tag": "จัดอยู่ 21-27 ธ.ค."
+      "trend_tag": "อีเวนต์บางนา"
     },
     {
-      "name": "ศูนย์ฯ สิริกิติ์ QSNCC (Thailand Coffee Fest 'Year End' & Rice Fest)",
+      "name": "ศูนย์ฯ สิริกิติ์ QSNCC (Lifestyle & Expo Hall เชื่อมสวนเบญจกิติ)",
       "category": "event",
       "area": "ศูนย์การประชุมแห่งชาติสิริกิติ์ (MRT ศูนย์ฯ สิริกิติ์)",
-      "hours": "24 - 27 ธ.ค. 2569 เวลา 10:00 - 20:00 น.",
-      "highlight": "เทศกาลกาแฟพิเศษส่งท้ายปีและงานข้าวไทย รวมโรงคั่วทั่วประเทศ เดินเสร็จแวะสวนเบญจกิติต่อได้ทันที",
+      "hours": "ทุกวัน 10:00 - 20:00 น.",
+      "highlight": "มหกรรมงานแฟร์ประจำสัปดาห์ (กาแฟ หนังสือ ท่องเที่ยว ไลฟ์สไตล์) เดินเชื่อม Skywalk สวนเบญจกิติได้ทันที",
       "map_query": "Queen Sirikit National Convention Center Bangkok",
       "venue": "qsncc",
       "trending": true,
-      "trend_tag": "ฮิตสุดสัปดาห์นี้"
+      "trend_tag": "ฮิตสุดสัปดาห์"
     },
     {
-      "name": "เซ็นทรัลเวิลด์ CTW (Disney Pixar Christmas & Countdown Fest)",
+      "name": "เซ็นทรัลเวิลด์ CTW (Outdoor Square Festival & Market)",
       "category": "event",
       "area": "ลานหน้า centralwOrld ราชประสงค์ (BTS ชิดลม/สยาม)",
-      "hours": "ทุกวัน 10:00 - 22:00 น. (คืนเคาท์ดาวน์เปิดข้ามปี)",
-      "highlight": "ต้นคริสต์มาส LED สูง 40 เมตร โซนหิมะจำลอง ตลาดของขวัญ และเวทีคอนเสิร์ตส่งท้ายปี",
+      "hours": "ทุกวัน 10:00 - 22:00 น.",
+      "highlight": "เทศกาลอาหาร ตลาดป๊อปอัป และงานแสดงแสงสีกลางลานหน้า CTW ใจกลางราชประสงค์",
       "map_query": "centralwOrld Bangkok",
       "venue": "ctw",
       "trending": true,
       "trend_tag": "แลนด์มาร์กติดเทรนด์"
     },
     {
-      "name": "สยามพารากอน (Magical Festive Celebration & Parc Paragon)",
+      "name": "สยามพารากอน (Parc Paragon Pop-Up & Paragon Hall)",
       "category": "event",
-      "area": "ลานพาร์ค พารากอน & Paragon Hall (ติด BTS สยาม)",
+      "area": "สยามพารากอน (ติด BTS สยาม)",
       "hours": "ทุกวัน 10:00 - 22:00 น.",
-      "highlight": "อุโมงค์ไฟคริสต์มาส อาร์ตอินสตอลเลชัน และมินิคอนเสิร์ตส่งท้ายปีใจกลางสยาม",
+      "highlight": "อีเวนต์ป๊อปอัปแบรนด์ดัง นิทรรศการศิลปะ และมินิคอนเสิร์ตใจกลางสยาม",
       "map_query": "Siam Paragon Bangkok",
       "venue": "paragon",
       "trending": true,
-      "trend_tag": "จัดอยู่ตอนนี้"
+      "trend_tag": "ใจกลางสยาม"
     },
     {
       "name": "ซีคอนสแควร์ ศรีนครินทร์ (ลานน้ำพุ Theme Fair & MUNx2)",
       "category": "event",
       "area": "ซีคอนสแควร์ ถนนศรีนครินทร์ (MRT สวนหลวง ร.9)",
       "hours": "ทุกวัน 10:30 - 21:30 น.",
-      "highlight": "อีเวนต์จำลองบรรยากาศธีมพิเศษกลางลานน้ำพุที่เปลี่ยนทุกสัปดาห์ พร้อมร้านอาหารไวรัลและโซนอาร์ต MUNx2",
+      "highlight": "งานแฟร์จำลองสถานที่ธีมไวรัลกลางลานน้ำพุที่สลับธีมใหม่ทุกสัปดาห์ พร้อมโซนอาร์ต MUNx2",
       "map_query": "Seacon Square Srinagarindra Bangkok",
       "venue": "seacon",
       "trending": true,
       "trend_tag": "ธีมงานไวรัล"
     },
     {
-      "name": "สวนลุมพินี (คอนเสิร์ตดนตรีในสวน & เดิน-วิ่งรับลมหนาว)",
+      "name": "สวนลุมพินี (ดนตรีในสวน & Active Rest เดิน-วิ่ง-เรือเป็ด)",
       "category": "event",
-      "area": "อาคารลุมพินีสถาน สวนลุมพินี (MRT สีลม / ลุมพินี)",
-      "hours": "สวนเปิด 04:30 - 22:00 น. | ดนตรีในสวนอาทิตย์ 27 ธ.ค. 17:30 น.",
-      "highlight": "ฟังดนตรีออร์เคสตราในสวนรับลมเย็นส่งท้ายปี (เข้าชมฟรี) ปั่นเรือเป็ด หรือวิ่ง Active Rest",
+      "area": "สวนลุมพินี ถนนพระราม 4 (MRT สีลม / ลุมพินี)",
+      "hours": "ทุกวัน 04:30 - 22:00 น. (งานกาชาด 18-31 ม.ค. 2570)",
+      "highlight": "พักผ่อนรับลมเย็น เดิน-วิ่ง ปั่นเรือเป็ด และชมดนตรีในสวนหรือเทศกาลประจำฤดูกาล",
       "map_query": "Lumpini Park Bangkok",
       "venue": "lumpini",
       "trending": true,
-      "trend_tag": "เข้าชมฟรีวันอาทิตย์"
+      "trend_tag": "โอเอซิสกลางเมือง"
     },
     {
-      "name": "อิมแพ็ค เมืองทองธานี (OTOP City 2026 & Lakeside Fest)",
+      "name": "อิมแพ็ค เมืองทองธานี (Concert, Expo & Lakeside Muang Thong)",
       "category": "event",
-      "area": "อาคารชาเลนเจอร์ 1-3 & ทะเลสาบเมืองทองธานี (รถไฟฟ้าสายสีชมพู)",
-      "hours": "19 - 27 ธ.ค. 2569 เวลา 10:00 - 21:00 น.",
-      "highlight": "มหกรรมของกินของฝากทั่วไทยส่งท้ายปีที่ชาเลนเจอร์ พร้อมโซนโกคาร์ทและร้านชิลริมทะเลสาบเมืองทอง",
-      "map_query": "IMPACT Challenger Muang Thong Thani",
+      "area": "อิมแพ็ค อารีน่า & ชาเลนเจอร์ เมืองทองธานี (รถไฟฟ้าสายสีชมพู)",
+      "hours": "ทุกวัน 10:00 - 21:00 น.",
+      "highlight": "คอนเสิร์ตใหญ่ มหกรรมเอ็กซ์โปประจำสัปดาห์ และโซนโกคาร์ท-ร้านอาหารริมทะเลสาบเมืองทองธานี",
+      "map_query": "IMPACT Muang Thong Thani",
       "venue": "impact",
       "trending": true,
-      "trend_tag": "จัดอยู่ 19-27 ธ.ค."
+      "trend_tag": "เมกะอีเวนต์"
     },
     {
-      "name": "วันแบงค็อก (The Starlit Christmas Tree & Show)",
+      "name": "วันแบงค็อก (One Bangkok Park & Art Loop)",
       "category": "event",
-      "area": "พระราม 4 - วิทยุ (ติด MRT ลุมพินี ตรงข้ามสวนลุม)",
-      "hours": "ทุกวัน 10:00 - 22:00 น. | โชว์ไฟ 18:30 / 19:30 / 20:30 น.",
-      "highlight": "ขบวน Christmas Troupe และสวนไฟฤดูหนาวกลางแลนด์มาร์กแห่งใหม่ถนนพระราม 4",
+      "area": "พระราม 4 - วิทยุ (ติด MRT ลุมพินี)",
+      "hours": "ทุกวัน 10:00 - 22:00 น.",
+      "highlight": "ลานกิจกรรมกลางแจ้ง นิทรรศการศิลปะสาธารณะ และร้านอาหารใหม่ติดเทรนด์",
       "map_query": "One Bangkok",
       "venue": "other_venue",
       "trending": true,
-      "trend_tag": "โชว์ไฟทุกค่ำ"
+      "trend_tag": "แลนด์มาร์กพระราม 4"
     },
     {
       "name": "Aromdee Art Studio",
@@ -541,26 +541,26 @@
       "trend_tag": "ครีเอทีฟโซนฮิต"
     },
     {
-      "name": "มูลนิธิอาสาสมัครเพื่อสังคม",
-      "category": "volunteer",
-      "area": "ประชาราษฎร์บำเพ็ญ 5 ห้วยขวาง (MRT ห้วยขวาง)",
-      "hours": "รอบอาสา 26-27 ธ.ค. 2569 (08:30-17:00) | สนง. จ.-ศ. 09:00-17:00",
-      "highlight": "คัดแยกสิ่งของ ผลิตสื่อการเรียนรู้เด็ก และจัดชุดเวชภัณฑ์ (เช็กที่ว่างทาง JitArsaBank)",
-      "map_query": "มูลนิธิอาสาสมัครเพื่อสังคม ห้วยขวาง กรุงเทพ",
-      "venue": "other_venue",
-      "trending": true,
-      "trend_tag": "เปิดรับสุดสัปดาห์นี้"
-    },
-    {
       "name": "สวนสาธารณะเฉลิมพระเกียรติ 6 รอบ พระชนมพรรษา (อาสาดูแลต้นไม้)",
       "category": "volunteer",
       "area": "พระราม 3 บางคอแหลม",
-      "hours": "กิจกรรม 27 ธ.ค. 2569 (08:30-12:30) | สวนเปิด 05:00-21:00",
-      "highlight": "กิจกรรมปลูกและดูแลต้นไม้ฟอกปอดให้เมือง (เช็กเกณฑ์รับสมัครบน JitArsaBank)",
+      "hours": "รอบกิจกรรมวันเสาร์-อาทิตย์ 08:30 - 12:30 น. | สวนเปิด 05:00 - 21:00 น.",
+      "highlight": "กิจกรรมปลูกและพรวนดินดูแลต้นไม้เพิ่มพื้นที่สีเขียวให้เมือง",
       "map_query": "สวนสาธารณะเฉลิมพระเกียรติ 6 รอบ พระชนมพรรษา พระราม 3",
       "venue": "other_venue",
       "trending": true,
       "trend_tag": "อาสาสิ่งแวดล้อม"
+    },
+    {
+      "name": "มูลนิธิกระจกเงา (อาสาคัดแยกหนังสือและสิ่งของแบ่งปัน)",
+      "category": "volunteer",
+      "area": "วิภาวดีรังสิต 62 แยก 4-7 หลักสี่",
+      "hours": "ทุกวัน 09:00 - 17:00 น.",
+      "highlight": "ช่วยคัดแยกเสื้อผ้า หนังสือ และของใช้ส่งต่อชุมชนที่ขาดแคลน ลงทะเบียนล่วงหน้าได้ทุกสัปดาห์",
+      "map_query": "มูลนิธิกระจกเงา วิภาวดี 62 กรุงเทพ",
+      "venue": "other_venue",
+      "trending": true,
+      "trend_tag": "เปิดรับทุกสัปดาห์"
     }
   ]
 }
